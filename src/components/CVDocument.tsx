@@ -4,8 +4,10 @@ import { Translation } from "../i18n/types";
 import { CV, CV_CONTACT, CV_NAME, CVEntry, CVLang } from "../data/cv";
 
 // One A4 page, nothing below 12 pt.
-const SANS = "Helvetica";
-const BOLD = "Helvetica-Bold";
+// Geist, the site's typeface. Registered in src/lib/cvFonts.ts (static WOFF files,
+// since react-pdf cannot read the variable font the site uses).
+const SANS = "Geist";
+const BOLD = 600;
 
 // Same monochrome as the site: ink, a secondary grey and a hairline. No accent hue.
 const INK = "#0E0E10";
@@ -17,16 +19,16 @@ const BODY = 12;
 const s = StyleSheet.create({
   page: {
     backgroundColor: "#ffffff",
-    paddingTop: 32,
+    paddingTop: 28,
     paddingBottom: 28,
-    paddingHorizontal: 40,
+    paddingHorizontal: 34,
     fontFamily: SANS,
     fontSize: BODY,
     color: INK,
-    lineHeight: 1.22,
+    lineHeight: 1.2,
   },
 
-  name: { fontSize: 24, fontFamily: BOLD, color: INK, lineHeight: 1.05, letterSpacing: -0.2, marginBottom: 5 },
+  name: { fontSize: 24, fontWeight: BOLD, color: INK, lineHeight: 1.05, letterSpacing: -0.2, marginBottom: 5 },
   headline: { fontSize: BODY, color: INK, marginBottom: 2 },
   contact: { fontSize: BODY, color: MUTED, marginBottom: 10 },
   link: { color: MUTED, textDecoration: "none" },
@@ -34,7 +36,7 @@ const s = StyleSheet.create({
 
   sectionTitle: {
     fontSize: BODY,
-    fontFamily: BOLD,
+    fontWeight: BOLD,
     color: INK,
     letterSpacing: -0.1,
     marginTop: 8,
@@ -46,7 +48,7 @@ const s = StyleSheet.create({
 
   entry: { marginBottom: 5 },
   row: { flexDirection: "row", justifyContent: "space-between" },
-  role: { fontSize: BODY, fontFamily: BOLD, flex: 1, paddingRight: 8, letterSpacing: -0.1 },
+  role: { fontSize: BODY, fontWeight: BOLD, flex: 1, paddingRight: 8, letterSpacing: -0.1 },
   dates: { fontSize: BODY, color: MUTED },
   place: { fontSize: BODY, color: MUTED, marginBottom: 1 },
   bullet: { flexDirection: "row", marginTop: 1 },

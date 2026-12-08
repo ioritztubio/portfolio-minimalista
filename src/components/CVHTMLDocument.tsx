@@ -10,10 +10,10 @@ const LINE = "#D0D0D6";
 const BODY = "16px";
 
 const base: React.CSSProperties = {
-  fontFamily: 'Helvetica, Arial, "Liberation Sans", sans-serif',
+  fontFamily: '"Geist Variable", Geist, system-ui, sans-serif',
   fontSize: BODY,
   color: INK,
-  lineHeight: 1.22,
+  lineHeight: 1.2,
   backgroundColor: "#fff",
 };
 
@@ -24,7 +24,7 @@ const SectionHead: React.FC<{ title: string }> = ({ title }) => (
       paddingTop: "8px",
       borderTop: `1px solid ${LINE}`,
       color: INK,
-      fontWeight: 700,
+      fontWeight: 600,
       letterSpacing: "-0.01em",
     }}
   >
@@ -35,7 +35,7 @@ const SectionHead: React.FC<{ title: string }> = ({ title }) => (
 const Entry: React.FC<{ e: CVEntry }> = ({ e }) => (
   <div style={{ marginBottom: "7px" }}>
     <div style={{ display: "flex", justifyContent: "space-between", gap: "12px" }}>
-      <span style={{ fontWeight: 700 }}>{e.role}</span>
+      <span style={{ fontWeight: 600 }}>{e.role}</span>
       <span style={{ color: MUTED, flexShrink: 0 }}>{e.dates}</span>
     </div>
     <div style={{ color: MUTED }}>{e.place}</div>
@@ -58,7 +58,7 @@ export const CVHTMLDocument: React.FC<Props> = ({ lang, padding = 42 }) => {
 
   return (
     <div style={{ ...base, padding: `${padding}px ${Math.round(padding * 1.25)}px` }}>
-      <p style={{ margin: "0 0 5px", fontSize: "32px", fontWeight: 700, lineHeight: 1.05, letterSpacing: "-0.015em" }}>{CV_NAME}</p>
+      <p style={{ margin: "0 0 5px", fontSize: "32px", fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.015em" }}>{CV_NAME}</p>
       <p style={{ margin: "0 0 3px" }}>{d.headline}</p>
       <p style={{ margin: "0 0 10px", color: MUTED }}>
         {CV_CONTACT.phone}

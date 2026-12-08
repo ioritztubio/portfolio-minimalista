@@ -2,6 +2,7 @@
 import React, { useEffect, useRef } from "react";
 import { BlobProvider } from "@react-pdf/renderer";
 import { useLanguage } from "../context/LanguageContext";
+import "../lib/cvFonts";
 import { CVDocument } from "./CVDocument";
 
 const Trigger: React.FC<{ blob: Blob | null; loading: boolean; fileName: string; onDone: () => void }> = ({
