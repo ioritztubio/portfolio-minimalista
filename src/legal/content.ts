@@ -13,7 +13,7 @@ export interface LegalDoc {
 }
 
 export const OWNER = {
-  name: "Ioritz Tubio Sánchez",
+  name: "Ioritz Tubío Sánchez",
   email: "ioritztubio1@gmail.com",
   location: "Donostia-San Sebastián (Gipuzkoa), Spain",
   locationEs: "Donostia-San Sebastián (Gipuzkoa), España",

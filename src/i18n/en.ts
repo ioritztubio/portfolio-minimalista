@@ -3,8 +3,8 @@ import { Translation } from './types';
 export const en: Translation = {
     lang: 'en',
     profile: {
-        name: "Ioritz Tubio Sanchez",
-        subtitle: "Software engineer focused on web development",
+        name: "Ioritz Tubío Sánchez",
+        subtitle: "Product engineer and full stack developer",
         location: "Donostia-San Sebastián",
         about: [
             "I'm a computer engineer and I build web applications. I'm currently studying for a master's degree in artificial intelligence (AI).",
@@ -32,29 +32,29 @@ export const en: Translation = {
         items: [
             {
                 type: "education",
-                title: "Master's in Artificial Intelligence",
+                title: "Master's degree in Artificial Intelligence",
                 organization: "Universidad Internacional de La Rioja (UNIR)",
-                dateStart: "June 2026",
+                dateStart: "May 2026",
                 dateEnd: "May 2027",
-                description: "Online master's degree worth 60 ECTS credits. The programme covers machine learning, deep learning, natural language processing, computer vision and AI engineering.\n\nI'm taking it to steer my career towards building AI applications.",
-                highlights: ["machine learning", "deep learning", "AI engineering"]
+                description: "Online master's degree worth 60 ECTS credits, covering machine learning, neural networks, natural language processing and computer vision.\n\nMy master's thesis is about shrinking AI models so they can detect faults in industrial bearings on a microcontroller.",
+                highlights: ["machine learning", "neural networks", "faults in industrial bearings"]
             },
             {
                 type: "work",
-                title: "Software Developer",
+                title: "Product Engineer · Full stack software engineer",
                 organization: "Swap Energía",
                 dateStart: "September 2026",
                 dateEnd: "Present",
-                description: "I'm part of the development team at Swap Energía, where I work on an enterprise resource planning (ERP) system for internal use. I develop with PHP and Vue on the application and with Python, FastAPI and MySQL on the services.\n\nFor each feature I handle the architecture and interface design, the development and the testing. Deployment to production is automated.\n\nThe team works with AI built into the development process. We use Claude and automated workflows that handle part of the code review and of fixing the errors found during testing.",
+                description: "I'm part of the development team at Swap Energía, where I work on an enterprise resource planning (ERP) system for internal use. I develop with PHP and Vue on the application and with Python, FastAPI and MySQL on the services.\n\nOn each feature I handle the whole cycle, from architecture and interface design to development, testing and follow-up in production, where deployment is automated.\n\nThe team works with AI built into the development process. We use Claude and automated workflows that handle part of the code review and of fixing the errors found during testing.",
                 tags: ["PHP", "Vue", "Python", "FastAPI", "MySQL", "Claude"]
             },
             {
                 type: "work",
-                title: "Junior Software Engineer",
+                title: "Full stack software engineer",
                 organization: "Skootik",
                 dateStart: "July 2025",
                 dateEnd: "August 2026",
-                description: "I worked directly with clients, prepared meetings and wrote up their minutes. On the projects I took part in, I gathered requirements with the client and turned them into technical specifications.\n\nI then presented progress in follow-up meetings and handled the scope changes that came up.\n\nI also designed and developed applications with Next.js, Node and Django REST, and set up servers on AWS with Docker to deploy them to production. Once they were live, I resolved incidents in direct contact with the users.",
+                description: "I joined as an intern in July 2025 and was hired as an engineer in September.\n\nI worked directly with clients, prepared meetings and wrote up their minutes. On the projects I took part in, I gathered requirements with the client and turned them into technical specifications.\n\nI then presented progress in follow-up meetings and handled the scope changes that came up.\n\nI also designed and developed applications with Next.js, Node and Django REST, and set up servers on AWS with Docker to deploy them to production. Once they were live, I resolved incidents in direct contact with the users.",
                 highlights: ["directly with clients", "servers on AWS"],
                 examples: [
                 {
@@ -77,7 +77,7 @@ export const en: Translation = {
                 organization: "Alerion Technologies",
                 dateStart: "July 2024",
                 dateEnd: "August 2024",
-                description: "Internship developing software for autonomous drone systems. I worked with TypeScript, Python and Bash on the mission control software, specifically on telemetry processing, connectivity checks and communication between components through Robot Operating System (ROS).\n\nI also set up continuous integration with Jenkins and managed repositories with Git and Bitbucket. The team followed an agile methodology organised in short iterations.",
+                description: "Internship developing software for autonomous drone systems. I worked with TypeScript, Python and Bash on the mission control software, specifically on telemetry processing, connectivity checks and communication between components through Robot Operating System (ROS).\n\nI also set up continuous integration with Jenkins and managed repositories with Git and Bitbucket. The team followed an agile methodology organised in short iterations.\n\nI built from scratch a compass that shows the drone's orientation in real time from its odometry.",
                 highlights: ["autonomous drone systems"],
                 tags: ["TypeScript", "Python", "Jenkins"]
             },
@@ -86,17 +86,9 @@ export const en: Translation = {
                 title: "Bachelor's in Computer Engineering",
                 organization: "University of the Basque Country (UPV/EHU)",
                 dateStart: "September 2021",
-                dateEnd: "February 2026",
-                description: "Training in software development, algorithms and systems programming, with team-based engineering projects. My final degree project was a platform for planning the resources of an academic centre, graded 8.5 out of 10.",
-                highlights: ["planning the resources of an academic centre"]
-            },
-            {
-                type: "education",
-                title: "Baccalaureate in Science and Technology",
-                organization: "Pasaia Lezo Lizeoa",
-                dateStart: "September 2019",
-                dateEnd: "June 2021",
-                description: "Baccalaureate in the science and technology track."
+                dateEnd: "January 2026",
+                description: "Software Engineering track. My final degree project was an academic management platform for the Cebanc vocational training centre, built with Next.js, Django, PostgreSQL and AWS.",
+                highlights: ["academic management platform"]
             },
             {
                 type: "work",
@@ -144,13 +136,6 @@ export const en: Translation = {
                 demoUrl: "https://orisdentalscan.com",
                 codePrivate: true,
                 codePrivateNote: "Source code is private due to company policies"
-            },
-            {
-                title: "Upcoming projects",
-                description: "I'm working on new projects, both for clients and of my own. I'll publish them here once they're finished.",
-                tags: [],
-                imageUrl: "",
-                comingSoon: true
             }
         ]
     },

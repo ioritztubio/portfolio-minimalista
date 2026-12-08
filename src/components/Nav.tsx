@@ -140,7 +140,7 @@ export const Nav: React.FC = () => {
             className="pressable grid h-8 place-items-center rounded-full px-3 text-[13px] font-semibold tracking-tight"
             style={{ color: "var(--ink)" }}
           >
-            Ioritz Tubio
+            Ioritz Tubío
           </a>
           <span className="mx-1 h-4 w-px" style={{ background: "var(--line-2)" }} aria-hidden="true" />
           {links.map((l) => {

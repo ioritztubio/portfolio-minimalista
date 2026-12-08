@@ -3,8 +3,8 @@ import { Translation } from './types';
 export const fr: Translation = {
     lang: 'fr',
     profile: {
-        name: "Ioritz Tubio Sanchez",
-        subtitle: "Ingénieur logiciel spécialisé en développement web",
+        name: "Ioritz Tubío Sánchez",
+        subtitle: "Product engineer et développeur full stack",
         location: "Donostia-San Sebastián",
         about: [
             "Je suis ingénieur informaticien et je développe des applications web. Je suis actuellement un master en intelligence artificielle (IA).",
@@ -32,29 +32,29 @@ export const fr: Translation = {
         items: [
             {
                 type: "education",
-                title: "Master en intelligence artificielle",
+                title: "Master universitaire en intelligence artificielle",
                 organization: "Universidad Internacional de La Rioja (UNIR)",
-                dateStart: "juin 2026",
+                dateStart: "mai 2026",
                 dateEnd: "mai 2027",
-                description: "Master en ligne de 60 crédits ECTS. Le programme couvre l'apprentissage automatique, l'apprentissage profond, le traitement automatique du langage naturel, la vision par ordinateur et l'ingénierie de l'IA.\n\nJe le suis pour orienter ma carrière vers le développement d'applications d'IA.",
-                highlights: ["l'apprentissage automatique", "l'apprentissage profond", "l'ingénierie de l'IA"]
+                description: "Master en ligne de 60 crédits ECTS couvrant l'apprentissage automatique, les réseaux de neurones, le traitement automatique du langage naturel et la vision par ordinateur.\n\nMon mémoire de fin de master porte sur la réduction de modèles d'IA pour détecter les défauts de roulements industriels depuis un microcontrôleur.",
+                highlights: ["l'apprentissage automatique", "les réseaux de neurones", "défauts de roulements industriels"]
             },
             {
                 type: "work",
-                title: "Développeur logiciel",
+                title: "Product Engineer · Ingénieur logiciel full stack",
                 organization: "Swap Energía",
                 dateStart: "septembre 2026",
                 dateEnd: "Présent",
-                description: "Je fais partie de l'équipe de développement de Swap Energía, où je travaille sur un progiciel de gestion intégré (ERP) à usage interne. Je développe avec PHP et Vue côté application, et avec Python, FastAPI et MySQL côté services.\n\nPour chaque fonctionnalité, je m'occupe de la conception de l'architecture et de l'interface, du développement et des tests. Le déploiement en production est automatisé.\n\nL'équipe intègre l'IA dans le processus de développement. Nous utilisons Claude et des flux de travail automatisés qui prennent en charge une partie de la revue de code et de la correction des erreurs détectées lors des tests.",
+                description: "Je fais partie de l'équipe de développement de Swap Energía, où je travaille sur un progiciel de gestion intégré (ERP) à usage interne. Je développe avec PHP et Vue côté application, et avec Python, FastAPI et MySQL côté services.\n\nPour chaque fonctionnalité, je m'occupe de tout le cycle, de la conception de l'architecture et de l'interface au développement, aux tests et au suivi en production, où le déploiement est automatisé.\n\nL'équipe intègre l'IA dans le processus de développement. Nous utilisons Claude et des flux de travail automatisés qui prennent en charge une partie de la revue de code et de la correction des erreurs détectées lors des tests.",
                 tags: ["PHP", "Vue", "Python", "FastAPI", "MySQL", "Claude"]
             },
             {
                 type: "work",
-                title: "Ingénieur logiciel junior",
+                title: "Ingénieur logiciel full stack",
                 organization: "Skootik",
                 dateStart: "juillet 2025",
                 dateEnd: "août 2026",
-                description: "J'ai travaillé directement avec des clients, préparé des réunions et rédigé leurs comptes rendus. Sur les projets auxquels j'ai participé, j'ai recueilli les besoins avec le client et je les ai traduits en spécifications techniques.\n\nJ'ai ensuite présenté l'avancement lors des réunions de suivi et géré les changements de périmètre.\n\nJ'ai aussi conçu et développé des applications avec Next.js, Node et Django REST, et mis en place des serveurs sur AWS avec Docker pour les déployer en production. Une fois en production, j'ai résolu les incidents en contact direct avec les utilisateurs.",
+                description: "Je suis entré comme stagiaire en juillet 2025 et j'ai été embauché comme ingénieur en septembre.\n\nJ'ai travaillé directement avec des clients, préparé des réunions et rédigé leurs comptes rendus. Sur les projets auxquels j'ai participé, j'ai recueilli les besoins avec le client et je les ai traduits en spécifications techniques.\n\nJ'ai ensuite présenté l'avancement lors des réunions de suivi et géré les changements de périmètre.\n\nJ'ai aussi conçu et développé des applications avec Next.js, Node et Django REST, et mis en place des serveurs sur AWS avec Docker pour les déployer en production. Une fois en production, j'ai résolu les incidents en contact direct avec les utilisateurs.",
                 highlights: ["directement avec des clients", "serveurs sur AWS"],
                 examples: [
                 {
@@ -77,7 +77,7 @@ export const fr: Translation = {
                 organization: "Alerion Technologies",
                 dateStart: "juillet 2024",
                 dateEnd: "août 2024",
-                description: "Stage de développement logiciel pour des systèmes de drones autonomes. J'ai travaillé avec TypeScript, Python et Bash sur le logiciel de contrôle de mission, plus précisément sur le traitement de la télémétrie, la vérification de la connectivité et la communication entre composants via Robot Operating System (ROS).\n\nJ'ai aussi configuré l'intégration continue avec Jenkins et géré des dépôts avec Git et Bitbucket. L'équipe suivait une méthode agile organisée en itérations courtes.",
+                description: "Stage de développement logiciel pour des systèmes de drones autonomes. J'ai travaillé avec TypeScript, Python et Bash sur le logiciel de contrôle de mission, plus précisément sur le traitement de la télémétrie, la vérification de la connectivité et la communication entre composants via Robot Operating System (ROS).\n\nJ'ai aussi configuré l'intégration continue avec Jenkins et géré des dépôts avec Git et Bitbucket. L'équipe suivait une méthode agile organisée en itérations courtes.\n\nJ'ai programmé de zéro une boussole qui affiche en temps réel l'orientation du drone à partir de son odométrie.",
                 highlights: ["drones autonomes"],
                 tags: ["TypeScript", "Python", "Jenkins"]
             },
@@ -86,17 +86,9 @@ export const fr: Translation = {
                 title: "Licence en génie informatique",
                 organization: "Université du Pays basque (UPV/EHU)",
                 dateStart: "septembre 2021",
-                dateEnd: "février 2026",
-                description: "Formation en développement logiciel, en algorithmique et en programmation système, avec des projets d'ingénierie en équipe. Mon projet de fin d'études était une plateforme de planification des ressources d'un établissement d'enseignement, notée 8,5 sur 10.",
-                highlights: ["planification des ressources d'un établissement d'enseignement"]
-            },
-            {
-                type: "education",
-                title: "Baccalauréat sciences et technologie",
-                organization: "Pasaia Lezo Lizeoa",
-                dateStart: "septembre 2019",
-                dateEnd: "juin 2021",
-                description: "Baccalauréat dans la filière sciences et technologie."
+                dateEnd: "janvier 2026",
+                description: "Spécialité génie logiciel. Mon projet de fin d'études était une plateforme de gestion académique pour le centre de formation professionnelle Cebanc, avec Next.js, Django, PostgreSQL et AWS.",
+                highlights: ["plateforme de gestion académique"]
             },
             {
                 type: "work",
@@ -144,13 +136,6 @@ export const fr: Translation = {
                 demoUrl: "https://orisdentalscan.com",
                 codePrivate: true,
                 codePrivateNote: "Code source privé en raison des politiques de l'entreprise"
-            },
-            {
-                title: "Projets à venir",
-                description: "Je travaille sur de nouveaux projets, pour des clients comme personnels. Je les publierai ici une fois terminés.",
-                tags: [],
-                imageUrl: "",
-                comingSoon: true
             }
         ]
     },

@@ -3,8 +3,8 @@ import { Translation } from './types';
 export const eu: Translation = {
     lang: 'eu',
     profile: {
-        name: "Ioritz Tubio Sanchez",
-        subtitle: "Web garapenean espezializatutako software ingeniaria",
+        name: "Ioritz Tubío Sánchez",
+        subtitle: "Product engineer eta full stack garatzailea",
         location: "Donostia",
         about: [
             "Informatika ingeniaria naiz eta web aplikazioak garatzen ditut. Orain adimen artifizialeko (AA) masterra egiten ari naiz.",
@@ -32,29 +32,29 @@ export const eu: Translation = {
         items: [
             {
                 type: "education",
-                title: "Adimen artifizialeko masterra",
+                title: "Adimen Artifizialeko Unibertsitate Masterra",
                 organization: "Universidad Internacional de La Rioja (UNIR)",
-                dateStart: "2026ko ekaina",
+                dateStart: "2026ko maiatza",
                 dateEnd: "2027ko maiatza",
-                description: "60 ECTS krediturreko online masterra. Programak ikasketa automatikoa, ikaskuntza sakona, hizkuntza naturalaren prozesamendua, ordenagailu bidezko ikusmena eta AA ingeniaritza lantzen ditu.\n\nNire ibilbidea AA aplikazioen garapenera bideratzeko egiten ari naiz.",
-                highlights: ["ikasketa automatikoa", "ikaskuntza sakona", "AA ingeniaritza"]
+                description: "60 ECTS krediturreko online masterra, ikasketa automatikoa, sare neuronalak, hizkuntza naturalaren prozesamendua eta ordenagailu bidezko ikusmena lantzen dituena.\n\nMaster amaierako lanean AA ereduen tamaina murriztu nahi dut, mikrokontrolagailu batetik errodamendu industrialetako akatsak detekta ditzaten.",
+                highlights: ["ikasketa automatikoa", "sare neuronalak", "errodamendu industrialetako akatsak"]
             },
             {
                 type: "work",
-                title: "Software garatzailea",
+                title: "Product Engineer · Full stack software ingeniaria",
                 organization: "Swap Energía",
                 dateStart: "2026ko iraila",
                 dateEnd: "Gaur egun",
-                description: "Swap Energía-ko garapen taldean nago, eta barne-erabilerako enpresa-baliabideen plangintza sistema (ERP) batean lan egiten dut. Aplikazioan PHP eta Vue erabiltzen ditut, eta zerbitzuetan Python, FastAPI eta MySQL.\n\nFuntzionalitate bakoitzean arkitekturaren eta interfazearen diseinuaz, garapenaz eta probez arduratzen naiz. Produkziorako hedapena automatizatuta dago.\n\nTaldeak AA garapen-prozesuan txertatuta du. Claude erabiltzen dugu, baita kode-berrikuspenaren eta probetan aurkitutako akatsen zuzenketaren zati bat egiten duten lan-fluxu automatizatuak ere.",
+                description: "Swap Energía-ko garapen taldean nago, eta barne-erabilerako enpresa-baliabideen plangintza sistema (ERP) batean lan egiten dut. Aplikazioan PHP eta Vue erabiltzen ditut, eta zerbitzuetan Python, FastAPI eta MySQL.\n\nFuntzionalitate bakoitzean ziklo osoaz arduratzen naiz, arkitekturaren eta interfazearen diseinutik garapenera, probetara eta produkzioko jarraipenera arte. Produkziorako hedapena automatizatuta dago.\n\nTaldeak AA garapen-prozesuan txertatuta du. Claude erabiltzen dugu, baita kode-berrikuspenaren eta probetan aurkitutako akatsen zuzenketaren zati bat egiten duten lan-fluxu automatizatuak ere.",
                 tags: ["PHP", "Vue", "Python", "FastAPI", "MySQL", "Claude"]
             },
             {
                 type: "work",
-                title: "Software ingeniari gaztea",
+                title: "Full stack software ingeniaria",
                 organization: "Skootik",
                 dateStart: "2025eko uztaila",
                 dateEnd: "2026ko abuztua",
-                description: "Bezeroekin zuzenean lan egin dut, bilerak prestatu ditut eta haien aktak idatzi ditut. Parte hartu dudan proiektuetan, eskakizunak bezeroarekin jaso ditut eta zehaztapen tekniko bihurtu ditut.\n\nOndoren, aurrerapenak jarraipen-bileretan aurkeztu ditut eta sortzen ziren irismen-aldaketak kudeatu ditut.\n\nAplikazioak ere diseinatu eta garatu ditut Next.js, Node eta Django REST-ekin, eta AWS-ko zerbitzariak muntatu ditut Docker-ekin produkzioan hedatzeko. Produkzioan jarri ondoren, gorabeherak konpondu ditut erabiltzaileekin harreman zuzenean.",
+                description: "2025eko uztailean bekadun gisa sartu nintzen, eta irailean ingeniari gisa kontratatu ninduten.\n\nBezeroekin zuzenean lan egin dut, bilerak prestatu ditut eta haien aktak idatzi ditut. Parte hartu dudan proiektuetan, eskakizunak bezeroarekin jaso ditut eta zehaztapen tekniko bihurtu ditut.\n\nOndoren, aurrerapenak jarraipen-bileretan aurkeztu ditut eta sortzen ziren irismen-aldaketak kudeatu ditut.\n\nAplikazioak ere diseinatu eta garatu ditut Next.js, Node eta Django REST-ekin, eta AWS-ko zerbitzariak muntatu ditut Docker-ekin produkzioan hedatzeko. Produkzioan jarri ondoren, gorabeherak konpondu ditut erabiltzaileekin harreman zuzenean.",
                 highlights: ["Bezeroekin zuzenean", "AWS-ko zerbitzariak"],
                 examples: [
                 {
@@ -77,7 +77,7 @@ export const eu: Translation = {
                 organization: "Alerion Technologies",
                 dateStart: "2024ko uztaila",
                 dateEnd: "2024ko abuztua",
-                description: "Drone autonomoen sistemetarako software garapeneko praktikak. TypeScript, Python eta Bash-ekin lan egin dut misio-kontroleko softwarean, zehazki telemetriaren prozesamenduan, konektibitatearen egiaztapenean eta osagaien arteko komunikazioan, Robot Operating System (ROS) bidez.\n\nIntegrazio jarraitua ere konfiguratu dut Jenkins-ekin, eta biltegiak kudeatu ditut Git eta Bitbucket-ekin. Taldeak iterazio laburretan antolatutako metodologia arina erabiltzen zuen.",
+                description: "Drone autonomoen sistemetarako software garapeneko praktikak. TypeScript, Python eta Bash-ekin lan egin dut misio-kontroleko softwarean, zehazki telemetriaren prozesamenduan, konektibitatearen egiaztapenean eta osagaien arteko komunikazioan, Robot Operating System (ROS) bidez.\n\nIntegrazio jarraitua ere konfiguratu dut Jenkins-ekin, eta biltegiak kudeatu ditut Git eta Bitbucket-ekin. Taldeak iterazio laburretan antolatutako metodologia arina erabiltzen zuen.\n\nHutsetik programatu nuen dronearen orientazioa denbora errealean erakusten duen iparrorratz bat, bere odometriatik abiatuta.",
                 highlights: ["Drone autonomoen"],
                 tags: ["TypeScript", "Python", "Jenkins"]
             },
@@ -86,17 +86,9 @@ export const eu: Translation = {
                 title: "Informatika ingeniaritzako gradua",
                 organization: "Euskal Herriko Unibertsitatea (EHU/UPV)",
                 dateStart: "2021eko iraila",
-                dateEnd: "2026ko otsaila",
-                description: "Software garapenean, algoritmoetan eta sistemen programazioan prestakuntza, taldeko ingeniaritza-proiektuekin. Gradu amaierako lana ikastetxe baten baliabideak planifikatzeko plataforma bat izan zen, eta 8,5eko kalifikazioa lortu zuen.",
-                highlights: ["ikastetxe baten baliabideak planifikatzeko"]
-            },
-            {
-                type: "education",
-                title: "Zientzia eta teknologiako batxilergoa",
-                organization: "Pasaia Lezo Lizeoa",
-                dateStart: "2019ko iraila",
-                dateEnd: "2021eko ekaina",
-                description: "Zientzia eta teknologiako modalitateko batxilergoa."
+                dateEnd: "2026ko urtarrila",
+                description: "Software Ingeniaritzako aipamena. Gradu amaierako lana Cebanc lanbide-heziketako ikastetxearentzako kudeaketa akademikoko plataforma bat izan zen, Next.js, Django, PostgreSQL eta AWS-rekin.",
+                highlights: ["kudeaketa akademikoko plataforma"]
             },
             {
                 type: "work",
@@ -144,13 +136,6 @@ export const eu: Translation = {
                 demoUrl: "https://orisdentalscan.com",
                 codePrivate: true,
                 codePrivateNote: "Iturburu-kodea pribatua da enpresako politikak direla eta"
-            },
-            {
-                title: "Datozen proiektuak",
-                description: "Proiektu berrietan ari naiz lanean, bezeroentzat zein pertsonalak. Amaitzen ditudanean hemen argitaratuko ditut.",
-                tags: [],
-                imageUrl: "",
-                comingSoon: true
             }
         ]
     },

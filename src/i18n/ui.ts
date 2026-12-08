@@ -2,7 +2,7 @@ import { Lang } from "./types";
 
 // Copy introduced with the glass redesign: hero statement, fact strip, closing and controls.
 const en = {
-  statement: "I build complete web applications and I'm specialising in artificial intelligence.",
+  statement: "I build web applications end to end from Donostia, and now I'm learning artificial intelligence.",
   factNow: "Now",
   factStudying: "Studying",
   factBased: "Based in",
@@ -24,7 +24,7 @@ const en = {
 export type UIStrings = typeof en;
 
 const es: UIStrings = {
-  statement: "Desarrollo aplicaciones web completas y me estoy especializando en inteligencia artificial.",
+  statement: "Desarrollo aplicaciones web de principio a fin desde Donostia, y ahora estoy aprendiendo inteligencia artificial.",
   factNow: "Ahora",
   factStudying: "Estudiando",
   factBased: "Desde",
@@ -44,7 +44,7 @@ const es: UIStrings = {
 };
 
 const eu: UIStrings = {
-  statement: "Web aplikazio osoak garatzen ditut eta adimen artifizialean espezializatzen ari naiz.",
+  statement: "Web aplikazioak hasieratik amaierara garatzen ditut Donostiatik, eta orain adimen artifiziala ikasten ari naiz.",
   factNow: "Orain",
   factStudying: "Ikasten",
   factBased: "Non",

@@ -35,7 +35,7 @@ export const LegalPage: React.FC<{ page: Page }> = ({ page }) => {
   // Move focus to the new page title so screen readers announce the change.
   useEffect(() => {
     headingRef.current?.focus();
-    document.title = `${doc.title} · Ioritz Tubio Sanchez`;
+    document.title = `${doc.title} · Ioritz Tubío Sánchez`;
   }, [doc.title]);
 
   return (
