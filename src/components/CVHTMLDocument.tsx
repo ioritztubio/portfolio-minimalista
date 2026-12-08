@@ -4,9 +4,9 @@ import { CV, CV_CONTACT, CV_NAME, CVEntry, CVLang } from "../data/cv";
 // On-page preview of the CV. Mirrors CVDocument (the PDF): same data, same
 // hierarchy, 12 pt body (16px at screen scale).
 
-const INK = "#111111";
-const MUTED = "#4a4a4a";
-const ACCENT = "#1f3a5f";
+const INK = "#0E0E10";
+const MUTED = "#45454B";
+const LINE = "#D0D0D6";
 const BODY = "16px";
 
 const base: React.CSSProperties = {
@@ -20,13 +20,12 @@ const base: React.CSSProperties = {
 const SectionHead: React.FC<{ title: string }> = ({ title }) => (
   <p
     style={{
-      margin: "12px 0 5px",
-      paddingBottom: "3px",
-      borderBottom: `1px solid ${ACCENT}`,
-      color: ACCENT,
+      margin: "11px 0 5px",
+      paddingTop: "8px",
+      borderTop: `1px solid ${LINE}`,
+      color: INK,
       fontWeight: 700,
-      textTransform: "uppercase",
-      letterSpacing: "0.08em",
+      letterSpacing: "-0.01em",
     }}
   >
     {title}
@@ -43,7 +42,7 @@ const Entry: React.FC<{ e: CVEntry }> = ({ e }) => (
     <ul style={{ margin: "1px 0 0", padding: 0, listStyle: "none" }}>
       {e.bullets.map((b, i) => (
         <li key={i} style={{ display: "flex", marginTop: "1px" }}>
-          <span aria-hidden="true" style={{ width: "13px", flexShrink: 0, color: ACCENT }}>•</span>
+          <span aria-hidden="true" style={{ width: "13px", flexShrink: 0, color: MUTED }}>•</span>
           <span>{b}</span>
         </li>
       ))}
@@ -59,8 +58,8 @@ export const CVHTMLDocument: React.FC<Props> = ({ lang, padding = 42 }) => {
 
   return (
     <div style={{ ...base, padding: `${padding}px ${Math.round(padding * 1.25)}px` }}>
-      <p style={{ margin: "0 0 5px", fontSize: "29px", fontWeight: 700, lineHeight: 1.1 }}>{CV_NAME}</p>
-      <p style={{ margin: "0 0 4px", color: ACCENT, fontWeight: 700 }}>{d.headline}</p>
+      <p style={{ margin: "0 0 5px", fontSize: "32px", fontWeight: 700, lineHeight: 1.05, letterSpacing: "-0.015em" }}>{CV_NAME}</p>
+      <p style={{ margin: "0 0 3px" }}>{d.headline}</p>
       <p style={{ margin: "0 0 10px", color: MUTED }}>
         {CV_CONTACT.phone}
         {"  ·  "}
@@ -81,7 +80,7 @@ export const CVHTMLDocument: React.FC<Props> = ({ lang, padding = 42 }) => {
       <SectionHead title={d.sections.skills} />
       {d.skills.map((sk, i) => (
         <div key={i} style={{ display: "flex", marginBottom: "1px" }}>
-          <span style={{ width: "200px", flexShrink: 0, fontWeight: 700 }}>{sk.label}</span>
+          <span style={{ width: "200px", flexShrink: 0, color: MUTED }}>{sk.label}</span>
           <span>{sk.value}</span>
         </div>
       ))}

@@ -7,9 +7,10 @@ import { CV, CV_CONTACT, CV_NAME, CVEntry, CVLang } from "../data/cv";
 const SANS = "Helvetica";
 const BOLD = "Helvetica-Bold";
 
-const INK = "#111111";
-const MUTED = "#4a4a4a";
-const ACCENT = "#1f3a5f";
+// Same monochrome as the site: ink, a secondary grey and a hairline. No accent hue.
+const INK = "#0E0E10";
+const MUTED = "#45454B";
+const LINE = "#D0D0D6";
 
 const BODY = 12;
 
@@ -25,36 +26,35 @@ const s = StyleSheet.create({
     lineHeight: 1.22,
   },
 
-  name: { fontSize: 22, fontFamily: BOLD, color: INK, lineHeight: 1.1, marginBottom: 4 },
-  headline: { fontSize: BODY, color: ACCENT, fontFamily: BOLD, marginBottom: 3 },
-  contact: { fontSize: BODY, color: MUTED, marginBottom: 8 },
+  name: { fontSize: 24, fontFamily: BOLD, color: INK, lineHeight: 1.05, letterSpacing: -0.2, marginBottom: 5 },
+  headline: { fontSize: BODY, color: INK, marginBottom: 2 },
+  contact: { fontSize: BODY, color: MUTED, marginBottom: 10 },
   link: { color: MUTED, textDecoration: "none" },
   profile: { fontSize: BODY, marginBottom: 2 },
 
   sectionTitle: {
     fontSize: BODY,
     fontFamily: BOLD,
-    color: ACCENT,
-    textTransform: "uppercase",
-    letterSpacing: 1,
-    marginTop: 9,
-    paddingBottom: 2,
+    color: INK,
+    letterSpacing: -0.1,
+    marginTop: 8,
+    paddingTop: 6,
     marginBottom: 4,
-    borderBottomWidth: 0.75,
-    borderBottomColor: ACCENT,
+    borderTopWidth: 0.5,
+    borderTopColor: LINE,
   },
 
   entry: { marginBottom: 5 },
   row: { flexDirection: "row", justifyContent: "space-between" },
-  role: { fontSize: BODY, fontFamily: BOLD, flex: 1, paddingRight: 8 },
+  role: { fontSize: BODY, fontFamily: BOLD, flex: 1, paddingRight: 8, letterSpacing: -0.1 },
   dates: { fontSize: BODY, color: MUTED },
   place: { fontSize: BODY, color: MUTED, marginBottom: 1 },
   bullet: { flexDirection: "row", marginTop: 1 },
-  dot: { width: 10, fontSize: BODY, color: ACCENT },
+  dot: { width: 10, fontSize: BODY, color: MUTED },
   bulletText: { flex: 1, fontSize: BODY },
 
   skillRow: { flexDirection: "row", marginBottom: 1 },
-  skillLabel: { width: 150, fontSize: BODY, fontFamily: BOLD },
+  skillLabel: { width: 150, fontSize: BODY, color: MUTED },
   skillValue: { flex: 1, fontSize: BODY },
 });
 
