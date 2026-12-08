@@ -239,6 +239,20 @@ html {
   html.has-cursor textarea { cursor: text; }
 }
 
+/* Scroll cue: a bead of light runs down a hairline three times, then rests */
+@keyframes scroll-bead {
+  0%   { transform: translateY(-16px); opacity: 0; }
+  25%  { opacity: 1; }
+  75%  { opacity: 1; }
+  100% { transform: translateY(44px); opacity: 0; }
+}
+.scroll-cue-bead {
+  transform: translateY(13px);
+  animation: scroll-bead 1.8s cubic-bezier(0.45, 0, 0.2, 1) var(--cue-delay, 2.6s) 3 both;
+}
+.scroll-cue:hover .scroll-cue-label,
+.scroll-cue:focus-visible .scroll-cue-label { color: var(--ink); }
+
 /* Reduced motion: keep fades, drop movement and loops */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -246,6 +260,7 @@ html {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
   }
+  .scroll-cue-bead { animation: none !important; opacity: 1; transform: translateY(13px); }
 }
 
 /* ── Long-form legal pages ─────────────────────────────── */

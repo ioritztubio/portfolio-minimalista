@@ -21,8 +21,8 @@ function initialLang(): Lang {
   } catch {
     /* storage blocked */
   }
-  const nav = navigator.language.slice(0, 2) as Lang;
-  return SELECTABLE_LANGS.includes(nav) ? nav : "en";
+  // Spanish by default; English and Basque only when the visitor picks them.
+  return "es";
 }
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {

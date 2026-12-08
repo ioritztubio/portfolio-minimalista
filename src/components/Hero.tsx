@@ -6,7 +6,7 @@ import { useLanguage } from "../context/LanguageContext";
 import { useCV } from "../context/CVContext";
 import { uiStrings } from "../i18n/ui";
 import { siteStrings } from "../i18n/site";
-import { gyroNeedsPermission, requestGyro, useFinePointer, useGyroActive, useMagnetic, useCinematic, useTilt } from "../lib/interaction";
+import { gyroNeedsPermission, requestGyro, useFinePointer, useGyroActive, useMagnetic, useCinematic, useMediaQuery, useTilt } from "../lib/interaction";
 import { isOngoing } from "../utils/dates";
 
 const BIRTH_DATE = new Date(2003, 10, 7);
@@ -34,6 +34,8 @@ export const Hero: React.FC = () => {
   // Only recede when the whole hero fits on screen; on phones it is taller than
   // the viewport and the info below the fold must stay readable while scrolling.
   const recede = useCinematic() && !reduce;
+  // Wide enough that the CTAs never reach the centre, tall enough that the hero reads as complete.
+  const showCue = useMediaQuery("(min-width: 1200px) and (min-height: 700px)");
 
   const now = timeline.items.find((e) => e.type === "work" && isOngoing(e));
   const studying = timeline.items.find((e) => e.type === "education" && isOngoing(e));
@@ -171,6 +173,9 @@ export const Hero: React.FC = () => {
           <Portrait src={profile.avatarUrl} alt={site.a11y.portrait} motionLabel={s.enableMotion} />
         </motion.div>
       </div>
+
+      {/* Only where the whole hero fits on screen; on phones the cut-off content already says "scroll". */}
+      {showCue && <ScrollCue label={s.navWork} delay={0.42 + words.length * 0.045 + 0.9} />}
     </section>
   );
 };
@@ -222,6 +227,41 @@ const Portrait: React.FC<{ src: string; alt: string; motionLabel: string }> = ({
         )}
       </AnimatePresence>
     </div>
+  );
+};
+
+// A hairline with a bead of light running down it: says "there is more below"
+// once the hero has finished arriving, then rests. Fades out as soon as you scroll.
+const ScrollCue: React.FC<{ label: string; delay: number }> = ({ label, delay }) => {
+  const reduce = useReducedMotion();
+  const { scrollY } = useScroll();
+  const opacity = useTransform(scrollY, [0, 60], [1, 0]);
+  const [gone, setGone] = useState(false);
+  useEffect(() => scrollY.on("change", (v) => setGone(v > 60)), [scrollY]);
+
+  return (
+    <motion.div
+      style={{ opacity }}
+      className="pointer-events-none absolute inset-x-0 top-[calc(100svh-96px)] flex justify-center"
+      aria-hidden={gone || undefined}
+    >
+      <motion.a
+        href="#projects"
+        tabIndex={gone ? -1 : undefined}
+        initial={reduce ? false : { opacity: 0, transform: "translateY(6px)" }}
+        animate={{ opacity: 1, transform: "translateY(0px)" }}
+        transition={{ duration: 0.6, ease: EASE, delay: reduce ? 0 : delay }}
+        className="scroll-cue pointer-events-auto flex min-h-11 flex-col items-center gap-2.5 rounded-full px-4 py-1.5"
+        style={{ "--cue-delay": `${delay + 0.4}s` } as React.CSSProperties}
+      >
+        <span className="scroll-cue-label font-mono text-[11px] uppercase tracking-[0.08em] transition-colors duration-150" style={{ color: "var(--ink-3)" }}>
+          {label}
+        </span>
+        <span className="relative block h-10 w-px overflow-hidden" style={{ background: "var(--line-2)" }} aria-hidden="true">
+          <span className="scroll-cue-bead absolute left-0 top-0 block h-3.5 w-px" style={{ background: "var(--ink)" }} />
+        </span>
+      </motion.a>
+    </motion.div>
   );
 };
 
