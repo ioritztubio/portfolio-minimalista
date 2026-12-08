@@ -1,4 +1,5 @@
 import React from "react";
+import { Lock } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { useConsent } from "../context/ConsentContext";
 import { siteStrings } from "../i18n/site";
@@ -33,6 +34,14 @@ export const Footer: React.FC = () => {
           <button onClick={openSettings} className="transition-colors duration-200 hover:text-[var(--ink)]">
             {s.footer.privacySettings}
           </button>
+          <a
+            href="https://master.ioritztubio.dev"
+            rel="nofollow"
+            className="inline-flex items-center gap-1.5 transition-colors duration-200 hover:text-[var(--ink)]"
+          >
+            <Lock aria-hidden="true" size={12} strokeWidth={1.8} />
+            {s.footer.master}
+          </a>
         </nav>
       </div>
     </footer>

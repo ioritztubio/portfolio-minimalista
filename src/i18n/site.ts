@@ -14,6 +14,7 @@ const en = {
     cookies: "Cookies",
     refunds: "Refunds",
     privacySettings: "Privacy settings",
+    master: "Master's panel",
   },
   consent: {
     title: "Your privacy",
@@ -72,6 +73,7 @@ const es: SiteStrings = {
     cookies: "Cookies",
     refunds: "Reembolsos",
     privacySettings: "Ajustes de privacidad",
+    master: "Panel del máster",
   },
   consent: {
     title: "Tu privacidad",
@@ -128,6 +130,7 @@ const eu: SiteStrings = {
     cookies: "Cookieak",
     refunds: "Itzulketak",
     privacySettings: "Pribatutasun ezarpenak",
+    master: "Masterraren panela",
   },
   consent: {
     title: "Zure pribatutasuna",
