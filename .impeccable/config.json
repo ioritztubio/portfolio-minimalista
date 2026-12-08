@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "helvetica",
+        "createdAt": "2026-12-08T16:22:47.445Z",
+        "reason": "CV preview must mirror the PDF, which uses react-pdf's built-in Helvetica; the CV is a print document, not site UI (assistant decision)"
+      }
+    ]
+  }
+}
